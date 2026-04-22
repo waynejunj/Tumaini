@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beddings</title>
+    <link rel="stylesheet" href="./dist/css/bootstrap.css">
+
+    <style>
+        .scroll-container {
+            scrollbar-width: thin;
+            scrollbar-color: #0d6efd #dee2e6;
+        }
+
+        .scroll-container::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .scroll-container::-webkit-scrollbar-thumb {
+            background: #0d6efd;
+            border-radius: 10px;
+        }
+
+        .card {
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="text-center">Beddings</h1>
+
+    <!-- Horizontal Scrolling Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h4 class="fw-bold">Featured Products</h4>
+                <a href="#" class="text-primary text-decoration-none">View All →</a>
+            </div>
+
+            <!-- Horizontal Scroll Container -->
+            <div class="d-flex flex-nowrap overflow-auto gap-4 pb-4 scroll-container">
+
+                <!-- Product Card 1 -->
+                <div class="card shadow-sm border-0" style="min-width: 260px;">
+                    <img src="https://via.placeholder.com/300x200/0d6efd/ffffff?text=Bed+Set" class="card-img-top"
+                        alt="Luxury Bedding">
+                    <div class="card-body">
+                        <h5 class="card-title">Premium Cotton Bed Set</h5>
+                        <p class="text-muted small">King Size • 4 Pieces</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold fs-5 text-success">KSh 6,500</span>
+                            <button class="btn btn-sm btn-outline-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="card shadow-sm border-0" style="min-width: 260px;">
+                    <img src="https://via.placeholder.com/300x200/198754/ffffff?text=Duvet" class="card-img-top"
+                        alt="Duvet">
+                    <div class="card-body">
+                        <h5 class="card-title">Ultra Soft Duvet Cover</h5>
+                        <p class="text-muted small">Queen Size • Grey</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold fs-5 text-success">KSh 3,200</span>
+                            <button class="btn btn-sm btn-outline-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="card shadow-sm border-0" style="min-width: 260px;">
+                    <img src="https://via.placeholder.com/300x200/dc3545/ffffff?text=Fashion" class="card-img-top"
+                        alt="Fashion">
+                    <div class="card-body">
+                        <h5 class="card-title">Women’s Ankara Dress</h5>
+                        <p class="text-muted small">Medium • Multi-color</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold fs-5 text-success">KSh 2,800</span>
+                            <button class="btn btn-sm btn-outline-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more cards here as needed -->
+                <div class="card shadow-sm border-0" style="min-width: 260px;">
+                    <img src="https://via.placeholder.com/300x200/ffc107/000000?text=Pillows" class="card-img-top"
+                        alt="Pillows">
+                    <div class="card-body">
+                        <h5 class="card-title">Memory Foam Pillows (2pcs)</h5>
+                        <p class="text-muted small">Set of 2</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold fs-5 text-success">KSh 1,900</span>
+                            <button class="btn btn-sm btn-outline-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

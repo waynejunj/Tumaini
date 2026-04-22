@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumaini Collections</title>
+
+    <link rel="stylesheet" href="./dist/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            padding-top: 70px;
+        }
+        img:hover {
+            transform: scale(1.2);
+            transition: 2s;
+        }
+
+        .footericons a{
+            text-decoration: none;
+        }
+
+        .prevbtn{
+            height: 50px;
+            width: 30px;
+            align-self: center;
+            background-color: black;
+            border-radius: 50%;
+        }
+
+        .nextbtn{
+            height: 50px;
+            width: 30px;
+            align-self: center;
+            background-color: black;
+            border-radius: 50%;
+        }
+
+        .indicators button{
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            background-color: black !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Nav section starts below -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top shadow-sm mb-2">
+        <div class="container">
+            <a href="index.html" class="navbar-brand fw-bold fs-4">
+                <img src="./images/shopping-cart.gif" alt="shopping-cart" height="40px" width="40px" class="rounded">
+                <span class="text-primary">Tumaini</span>Collections
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+                <div class="navbar-nav ms-auto">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="./beddings.html" class="nav-link">Beddings</a>
+                    <a href="./fashion.html" class="nav-link">Fashion</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#" class="nav-link position-relative ms-3">
+                        <i class="bi bi-cart3 fs-5 text-light"></i>
+                        <span
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger fs-14">3</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!--  nav section ends above -->
+
+    <!-- Carousel section starts below -->
+    <section class="container-fluid">
+        <div class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" id="mycarousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators indicators">
+                <button class="active" data-bs-target="#mycarousel" data-bs-slide-to="0"></button>
+                <button data-bs-target="#mycarousel" data-bs-slide-to="1"></button>
+                <button data-bs-target="#mycarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- carousel inner -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./images/slide1.jpg" alt="slide1" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="./images/slide2.jpg" alt="slide2" class="d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="./images/slide3.jpg" alt="slide3" class="d-block w-100">
+                </div>
+            </div>
+
+            <!-- carousel controls -->
+            <button class="carousel-control-prev prevbtn" data-bs-target="#mycarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next nextbtn" data-bs-target="#mycarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Section three starts below -->
+    <section class="row container-fluid">
+        <div class="col-md-3">
+            <img src="./images/advert.jpg" alt="" class="w-100">
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/alionskettle.jpg" alt="alions Kettle" height="230px" width="230px">
+            <h6>Alions Kettle</h6>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto veritatis maiores magni, reprehenderit at
+                et.</p>
+
+            <b class="text-warning">Ksh 2,100</b><br>
+            <span class="badge bg-danger">5% off</span>
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/Mika2slicetoaster.png" alt="Mika2slicetoaster" height="230px" width="230px">
+            <h6>Mika Toaster</h6>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto veritatis maiores magni, reprehenderit at
+                et.</p>
+
+            <b class="text-warning">Ksh 4,500</b><br>
+            <span class="badge bg-danger">10% off</span>
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/cooker.jpg" alt="cooker" height="230px" width="230px">
+            <h6>Pro Cooker</h6>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto veritatis maiores magni, reprehenderit at
+                et.</p>
+
+            <b class="text-warning">Ksh 12,100</b><br>
+            <span class="badge bg-danger">20% off</span>
+        </div>
+    </section>
+    <!-- Section three ends above -->
+
+    <!-- section four starts below -->
+    <section class="row container-fluid my-3">
+        <div class="col-md-6">
+            <img src="./images/advert1.jpg" alt="Advert1" class="w-100">
+        </div>
+
+        <div class="col-md-6">
+            <img src="./images/advert2.jpg" alt="Advert2" class="w-100">
+        </div>
+    </section>
+    <!-- Section four ends above -->
+
+    <!-- Section five starts below -->
+    <h3>Beddings</h3>
+    <section class="row container-fluid beddings">
+        <div class="col-md-3 text-center">
+            <img src="./images/bed1.jpg" alt="floralbedding" class="w-100">
+            <h6>Floral Bedding</h6>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, quisquam.</p>
+
+            <b class="text-warning">Ksh 10,000</b><br>
+            <span class="badge bg-danger">15% off</span>
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/bed2.jpg" alt="duvet" class="w-100" height="280px">
+            <h6>White Premium Duvet</h6>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, quisquam.</p>
+
+            <b class="text-warning">Ksh 3,800</b><br>
+            <span class="badge bg-danger">15% off</span>
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/bed3.jpg" alt="doublesided" class="w-100" height="280px">
+            <h6>Plain Double sided</h6>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, quisquam.</p>
+
+            <b class="text-warning">Ksh 2,300</b><br>
+            <span class="badge bg-danger">5% off</span>
+        </div>
+
+        <div class="col-md-3 text-center">
+            <img src="./images/bed12.jpg" alt="Quality" class="w-100" height="280px">
+            <h6>Binded Quality</h6>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, quisquam.</p>
+
+            <b class="text-warning">Ksh 4,000</b><br>
+            <span class="badge bg-danger">20% off</span>
+        </div>
+    </section>
+    <!-- Section five ends above -->
+
+    <!-- section six starts below -->
+    <h3>Smartphones</h3>
+    <section class="row container-fluid">
+        <div class="col-md-4 text-center">
+            <div class="card shadow">
+                <div class="card-header">
+                    <h6>Samsung Galaxy A03s</h6>
+                </div>
+                <div class="card-body">
+                    <img src="./images/phone1.jpg" alt="GalaxyA03s" height="350px" width="100%">
+                </div>
+
+                <div class="card-footer">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis consequuntur et pariatur
+                        accusantium dolorum similique.</p>
+
+                    <b class="text-warning">Ksh 14000</b><br>
+                    <span class="badge bg-danger">5% Off</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 text-center">
+            <div class="card shadow">
+                <div class="card-header">
+                    <h6>Iphone 7</h6>
+                </div>
+                <div class="card-body">
+                    <img src="./images/phone2.jpg" alt="Iphone7" height="350px" width="100%">
+                </div>
+
+                <div class="card-footer">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis consequuntur et pariatur
+                        accusantium dolorum similique.</p>
+
+                    <b class="text-warning">Ksh 7000</b><br>
+                    <span class="badge bg-danger">5% Off</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 text-center">
+            <div class="card shadow">
+                <div class="card-header">
+                    <h6>ItelA18</h6>
+                </div>
+                <div class="card-body">
+                    <img src="./images/phone3.jpg" alt="ItelA18" height="350px" width="100%">
+                </div>
+
+                <div class="card-footer">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis consequuntur et pariatur
+                        accusantium dolorum similique.</p>
+
+                    <b class="text-warning">Ksh 5000</b><br>
+                    <span class="badge bg-danger">15% Off</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section six ends above -->
+
+    <!-- section seven starts below -->
+    <section class="bg-warning mt-3" id="contact">
+        <div class="row container-fluid">
+            <div class="col-md-4 text-center text-light">
+                <h5>About Us</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus laudantium saepe, ab id quaerat nemo
+                    pariatur unde sit qui error iste tempora delectus ratione autem quos doloremque nesciunt hic!
+                    Voluptatum!</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A omnis laboriosam assumenda laudantium
+                    eligendi corrupti.</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-light text-center">Contact Us</h5>
+                <form action="">
+                    <label for="" class="form-label fw-bold">Email address</label>
+                    <input type="email" placeholder="name@example.com" class="form-control">
+
+                    <label for="" class="form-label fw-bold">Comment</label>
+                    <textarea name="" id="" placeholder="Type here...." rows="4" class="form-control"></textarea>
+                </form>
+                <button class="btn btn-outline-danger mt-3">
+                    Send Message
+                </button>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-center text-light">Stay Connected</h5>
+                <div class="text-center footericons my-2">
+                    <a href="https://www.facebook.com/modcominstitute/" target="_blank">
+                        <img src="./images/fb.png" alt="fbicon">
+                    </a>
+
+                    <a href="https://www.instagram.com/gruv_cone/" class="mx-2" target="_blank">
+                        <img src="./images/in.png" alt="igicon">
+                    </a>
+
+                    <a href="https://x.com/janjiipro" target="_blank">
+                        <img src="./images/x.png" alt="xicon">
+                    </a>
+                </div>
+
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga voluptatibus inventore cumque asperiores corrupti dolore tempora? Ex doloribus expedita ullam ipsum molestiae odio, neque suscipit harum labore eos porro ratione!</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <script src="./dist/js/bootstrap.js"></script>
+</body>
+
+</html>
